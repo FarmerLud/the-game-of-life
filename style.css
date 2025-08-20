@@ -1,0 +1,39 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #777;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    align-items: center;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+.cell {
+    width: 1em;
+    height: 1em;
+    border: 1px solid rgb(58, 58, 58);
+    flex-shrink: 0;
+}
+
+.active-cell {
+    background-color: rgb(63, 2, 2);
+}
+
+.play-button {
+    color: rgb(61, 61, 61);
+    width: 5em;
+    background-color: #c1c1c1;
+    border-radius: 0.75em;
+}
+
+.play-button:hover {
+    cursor: pointer;
+}
